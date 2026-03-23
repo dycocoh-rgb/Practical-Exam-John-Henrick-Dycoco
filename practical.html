@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang = "en">
+	<head>
+	<title> Pizza by the slice </title>
+	</head>
+
+	<style>
+		table, th, td {
+		border: 1px solid black;
+
+	}
+
+	<body>
+
+		<form>
+			<h3>1| Enter your personal Information </h3>
+			<br>
+			<label for="fname">Fullname:</label><br>
+			<input type="text" id="fname" name="fname"> <br>
+			<label for="email">Email:</label><br>
+			<input type="text" id="email" name="email"> <br>
+			<label for="age">Age:</label><br>
+			<input type="text" id="age" name="age"> <br>
+			
+			<h3>2| Pizza size </h3>
+			<br>
+			
+			<input type="radio" id="small" name="size" value="Small">
+			<label for="small">Small</label> <br>
+			<input type="radio" id="medium" name="size" value="Medium">
+			<label for="medium">Medium</label> <br>
+			<input type="radio" id="large" name="size" value="Large">
+			<label for="large">Large</label> <br>
+			<input type="radio" id="extra_large" name="size" value="Extra_large">
+			<label for="extra_large">Extra large</label> <br>
+
+			<h3>3| Crust Type </h3>
+			<br>
+			
+			<label for="crust">Crust Type</label><br>
+			<select name="crust" id="crust" placeholder="--choose a crust--">
+			<option value="thin">Thin</option>
+			<option value="thick">Thick</option>
+			<option value="stuffed">Stuffed</option>
+			<option value="gluten_free">Gluten-free</option>
+			</select>
+
+			<h3>4| Choose your sauce</h3>
+			<br>
+			
+			<select name="sauce" id="sauce">
+			<optgroup label="Classic">
+			<option value="tomato">Tomato</option>
+			<option value="garlic-white">Garlic-White</option>
+			</optgroup>
+			<optgroup label="Special">
+			<option value="pesto">Pesto</option>
+			<option value="barbecue">Barbecue</option>
+			</optgroup>
+			</select>
+
+			<h3>5| Toppings</h3>
+			<br>
+			
+			<input type="checkbox" id="cheese" name="toppings" value="Cheese">
+			<label for="cheese">Cheese</label> <br>
+
+			<input type="checkbox" id="pepperoni" name="toppings" value="Pepperoni">
+			<label for="pepperoni">Pepperoni</label> <br>
+
+			<input type="checkbox" id="mushroom" name="toppings" value="Mushroom">
+			<label for="mushroom">Mushroom</label> <br>
+
+			<input type="checkbox" id="onions" name="toppings" value="Onions">
+			<label for="onions">onions</label> <br>
+
+			<input type="checkbox" id="bell pepper" name="toppings" value="Bell pepper">
+			<label for="bell pepper">Bell pepper</label> <br>
+
+			<input type="checkbox" id="olives" name="toppings" value="Olives">
+			<label for="olives">Olives</label> <br>
+
+			<input type="checkbox" id="bacon" name="toppings" value="Bacon">
+			<label for="Bacon">Bacon</label> <br>
+
+			<input type="checkbox" id="pineapple" name="toppings" value="Pineapple">
+			<label for="pineapple">Pineapple</label> <br>
+
+			<h3>6| Delivery Method</h3>
+			<br>
+
+			<input type="radio" id="store-pickup" name="delivery" value="Store-pickup">
+			<label for="store-pickup"> Store Pickup </label> <br>
+
+			<input type="radio" id="home-delivery" name="delivery" value="Home-delivery">
+			<label for="home-delivery"> Home Delivery </label> <br>
+
+			<label for="address"> Addresss: </label> 
+			<br>
+
+			<textarea id="address" name="address" rows="3" placeholder="Enter your complete address here:"></textarea>
+
+			<h3>7| Payment Information</h3>
+			<br>
+			
+			<table style="width:100px">
+			<tr>
+				<th>Size</th>
+				<th>Base Price</th>
+				<th>Extra Toppings (each)</th>
+			</tr>
+			<tr>
+				<td></td>
+			</table>
+
+		</form>
+
+	</body>
